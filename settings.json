@@ -6,9 +6,9 @@
     "type": "offline"
   },
   "server": {
-    "ip": "slobtest1.aternos.me",
-    "port": 27586,
-    "version": "",
+    "ip": "schoolsmp-7wc3.aternos.me",
+    "port": 29362,
+    "version": "26.1.1",
     "try-creative": false
   },
   "position": {
